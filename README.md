@@ -1,9 +1,10 @@
 # ToDoList-app
-
 Esse repositório funciona em conjunto com o REA sobre frameworks (https://github.com/jpbrandes/REARepository), o ToDoList atual refatora a versão antiga presente no REA para funcionar de maneira standalone. O Todolist do Recurso Educacional Aberto é uma versão dependente do Uvicorn rodando em segundo plano. Com essa refatoração, o aplicativo já possui uma interface gráfica e funciona de maneira independente e sem internet, exatamente como um aplicativo desktop padrão.
 
-## Dependências do projeto
+## src
+Pasta que contém o código fonte da aplicação.
 
+## Dependências do projeto
 O projeto usa Python e SQLite como ferramentas base, além das dependências que devem ser instaladas com o PIP:
 
 ```bash
@@ -13,7 +14,6 @@ pip install customtkinter tkcalendar
 - **tkcalendar**: é um módulo do tkinter original que adiciona suporte a um calendário.
 
 ## Módulos extras usados no projeto
-
 - **datetime**: responsável pela manipulação de datas e horas.
 - **re**: biblioteca usada para processamento e busca de texto.
 - **os**: usada para comunicação com o sistema operacional, usada principalmente para gerenciar caminhos e diretórios.
@@ -23,7 +23,6 @@ pip install customtkinter tkcalendar
 - **filedialog**: diálogo usado para o sistema salvar algum arquivo em determinado diretório do sistema.
 
 ## Empacotar o projeto
-
 Para empacotar o projeto em um executável puro, é necessário usar o PyInstaller, ele pode ser instalado através do PIP:
 
 ```bash
